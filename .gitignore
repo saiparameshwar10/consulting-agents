@@ -1,0 +1,8 @@
+case_data/
+outputs/
+run_logs/
+.ipynb_checkpoints/
+__pycache__/
+.env
+.venv/
+.DS_Store

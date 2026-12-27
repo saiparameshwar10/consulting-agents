@@ -1,0 +1,8 @@
+pandas
+numpy
+openpyxl
+python-docx
+anthropic
+networkx
+matplotlib
+jupyter
